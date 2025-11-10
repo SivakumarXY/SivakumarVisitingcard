@@ -1,0 +1,145 @@
+ body{
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  perspective: 1000px;
+}
+
+.smallContainer {
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  border-radius: 7px;
+  height: 250px;
+  width: 480px;
+  box-shadow: 0 0 20px 10px #BEBFC5;
+  background: #F8F8FF;
+  transition: transform 4s;
+  transform-style: preserve-3d;
+  
+}
+
+table tr { line-height: 0.3; }
+
+.socialMedia{
+
+  height: 250px;
+  width: 90px;
+  border-top-left-radius: 70px;
+  border-bottom-right-radius: 80px;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+
+.smallContainer:hover, .backPage {
+  transform: rotateY(180deg);
+ 
+
+  
+
+  
+}
+
+.socialMedia, .frontPage, .backPage{
+ backface-visibility: hidden;
+}
+
+.backPage{
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.qrcode{
+  position: relative;
+  margin-bottom:5px;
+  margin-left: 5px;
+  margin-top: 5px;
+  
+  
+}
+
+.primarySkill{
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  margin-left: 300px;
+  margin-bottom: 150px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
